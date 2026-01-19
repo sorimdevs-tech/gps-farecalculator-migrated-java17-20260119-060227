@@ -1,3 +1,4 @@
+// Migrated to Java 17 by Java Migration Accelerator
 package com.codniv.e_transport.adapter;
 
 import android.content.Context;
